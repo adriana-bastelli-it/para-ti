@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es" class="con-magia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tengo algo especial para ti</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; media-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="visor" content="js/visor.js?v=954bea7e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tengo algo especial para ti…">
+<meta property="og:description" content="Ábrelo cuando tengas un momento tranquilo.">
+<meta property="og:url" content="https://adriana-bastelli-it.github.io/para-ti/">
+<meta property="og:image" content="https://adriana-bastelli-it.github.io/para-ti/img/vista.jpg">
+<link rel="preload" href="fuentes/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#FCE4EC">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="img/sello.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css?v=a8127912">
+</head>
+<body data-etapa="bienvenida">
+
+
+<div class="cielo cielo--alba" aria-hidden="true"></div>
+<div class="cielo cielo--tarde" aria-hidden="true"></div>
+<div class="cielo cielo--noche" aria-hidden="true"></div>
+<canvas class="particulas" id="particulas-fondo" aria-hidden="true"></canvas>
+
+<button class="musica" id="musica" type="button" aria-label="Silenciar la música" aria-pressed="true" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V6.2l10-2v11.3"/><circle cx="6.6" cy="17.6" r="2.5"/><circle cx="16.6" cy="15.6" r="2.5"/><path class="musica__raya" d="M4 4l16 16"/></svg>
+</button>
+
+<main>
+
+<section class="etapa etapa--bienvenida" id="bienvenida" data-activa>
+  <div class="bienvenida">
+    <div class="sobre" id="sobre" aria-hidden="true">
+      <div class="sobre__sombra"></div>
+      <div class="sobre__cuerpo">
+        <svg class="sobre__fondo" viewBox="0 0 300 205">
+          <defs>
+            <linearGradient id="forro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EADCF8"/><stop offset="1" stop-color="#CDB4E4"/></linearGradient>
+            <pattern id="motivo" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+              <path d="M6.5 9.8C4.3 7.7 2.6 6.4 2.6 4.5c0-1.2.9-2 1.9-2 .8 0 1.6.5 2 1.3.4-.8 1.2-1.3 2-1.3 1 0 1.9.8 1.9 2 0 1.900-1.700 3.200-3.900 5.300z" fill="#C9A132" opacity=".55"/>
+              <path d="M19.500 15.500c.2 2 .7 2.500 2.700 2.700-2 .2-2.500.7-2.700 2.700-.2-2-.7-2.500-2.700-2.700 2-.2 2.500-.7 2.700-2.700z" fill="#C9A132" opacity=".6"/>
+            </pattern>
+          </defs>
+          <rect width="300" height="205" rx="9" fill="url(#forro)"/>
+          <rect width="300" height="205" rx="9" fill="url(#motivo)"/>
+        </svg>
+        <div class="sobre__carta"><img src="img/esquina.svg" alt=""><img src="img/esquina.svg" alt=""></div>
+        <svg class="sobre__bolsillo" viewBox="0 0 300 205">
+          <defs>
+            <linearGradient id="lado-i" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9B6BF"/><stop offset="1" stop-color="#DDA0AC"/></linearGradient>
+            <linearGradient id="lado-d" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#EFC1C8"/><stop offset="1" stop-color="#E0A6B1"/></linearGradient>
+            <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D2D7"/><stop offset="1" stop-color="#E8B4BC"/></linearGradient>
+          </defs>
+          <path d="M0 9Q0 3 5 4L156 116 6 204Q0 204 0 196Z" fill="url(#lado-i)"/>
+          <path d="M300 9Q300 3 295 4L144 116 294 204Q300 204 300 196Z" fill="url(#lado-d)"/>
+          <path d="M3 201 136 100Q150 90 164 100L297 201Q296 205 291 205H9Q4 205 3 201Z" fill="url(#base)"/>
+          <path d="M3 201 136 100Q150 90 164 100L297 201" fill="none" stroke="#FFF3F1" stroke-opacity=".8" stroke-width="1.200"/>
+        </svg>
+        <div class="sobre__solapa">
+          <div class="sobre__cara"><svg viewBox="0 0 300 134">
+            <defs><linearGradient id="solapa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3CCD2"/><stop offset=".7" stop-color="#EDBFC7"/><stop offset="1" stop-color="#E3A9B4"/></linearGradient></defs>
+            <path d="M1 7Q2 0 10 0H290Q298 0 299 7L165 123Q150 135 135 123Z" fill="url(#solapa)"/>
+            <path d="M4 9 136 121Q150 132 164 121L296 9" fill="none" stroke="#D4AF37" stroke-opacity=".75" stroke-width="1.300"/>
+          </svg></div>
+          <div class="sobre__cara sobre__cara--forro"><svg viewBox="0 0 300 134">
+            <path d="M1 7Q2 0 10 0H290Q298 0 299 7L165 123Q150 135 135 123Z" fill="#F1C8CF"/>
+            <path d="M12 5H288L161 115Q150 124 139 115Z" fill="url(#forro)"/>
+            <path d="M12 5H288L161 115Q150 124 139 115Z" fill="url(#motivo)"/>
+          </svg></div>
+        </div>
+        <div class="sobre__sello">
+          <img class="sobre__mitad sobre__mitad--i" src="img/sello.svg" alt="" draggable="false">
+          <img class="sobre__mitad sobre__mitad--d" src="img/sello.svg" alt="" draggable="false">
+        </div>
+      </div>
+    </div>
+    <div class="bienvenida__texto">
+      <h1 tabindex="-1">Tengo algo especial para ti… ❤️</h1>
+      <button class="boton boton--vino" id="abrir" type="button">Abrir mi sorpresa 💌</button>
+      <p class="aviso" id="aviso" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section class="etapa etapa--carta" id="carta" aria-label="Dedicatoria" inert>
+  <div class="carta">
+    <article class="papel">
+      <img class="papel__esquina" src="img/esquina.svg" alt="">
+      <img class="papel__esquina" src="img/esquina.svg" alt="">
+      <img class="papel__esquina" src="img/esquina.svg" alt="">
+      <img class="papel__esquina" src="img/esquina.svg" alt="">
+      <div class="solo-lectores" id="carta-accesible" tabindex="-1"></div>
+      <div class="papel__texto" id="carta-texto" aria-hidden="true"></div>
+      <div class="firma" id="firma" aria-hidden="true"></div>
+    </article>
+    <div class="carta__accion">
+      <button class="boton boton--vino" id="descubrir" type="button" hidden>Descubrir mi regalo 🎁</button>
+    </div>
+  </div>
+  <button class="enlace carta__saltar" id="saltar" type="button" hidden>Mostrar la carta completa</button>
+</section>
+
+<section class="etapa etapa--regalo" id="regalo" aria-label="Tu regalo" inert>
+  <div class="regalo">
+    <div class="escenario" id="escenario">
+      <div class="escenario__halo" aria-hidden="true"></div>
+      <div class="libro" id="libro" role="img" aria-label="El libro que te regalo">
+        <div class="libro__cara libro__contra"></div>
+        <div class="libro__cara libro__hojas libro__hojas--frente"><img src="img/sello.svg" alt=""></div>
+        <div class="libro__cara libro__hojas libro__hojas--canto"></div>
+        <div class="libro__cara libro__hojas libro__hojas--arriba"></div>
+        <div class="libro__cara libro__hojas libro__hojas--abajo"></div>
+        <div class="libro__cara libro__lomo"><span id="lomo"></span></div>
+        <div class="libro__cara libro__portada"></div>
+      </div>
+      <button class="latido" id="latido" type="button" aria-label="Toca el corazón">
+        <svg viewBox="-40 -40 80 76" aria-hidden="true">
+          <defs><radialGradient id="rubor" cx=".34" cy=".26" r=".9"><stop offset="0" stop-color="#FFD9E0"/><stop offset=".42" stop-color="#EE93A8"/><stop offset="1" stop-color="#B94A73"/></radialGradient></defs>
+          <path d="M0 30C-10 20-34 6-34-13-34-26-25-34-14-34-7-34-2-30 0-24 2-30 7-34 14-34 25-34 34-26 34-13 34 6 10 20 0 30Z" fill="url(#rubor)"/>
+          <path d="M-26-14C-26-22-21-27-14-27" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <h2 id="presentacion" tabindex="-1"></h2>
+    <div class="regalo__botones">
+      <button class="boton boton--crema" id="leer" type="button">📖 Leer mi libro</button>
+      <button class="boton boton--oro" id="leer-historia" type="button">💝 Leer la historia especial</button>
+      <button class="boton boton--tenue" id="descargar" type="button">⬇️ Descargar mi libro</button>
+      <button class="boton boton--tenue" id="releer" type="button">💌 Volver a leer la dedicatoria</button>
+    </div>
+    <p class="aviso aviso--claro" id="aviso-regalo" role="status"></p>
+  </div>
+</section>
+
+<section class="etapa etapa--lector" id="lector" aria-label="Lector del libro" inert>
+  <header class="lector__barra">
+    <button class="icono" id="lector-cerrar" type="button" aria-label="Volver a mi regalo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg></button>
+    <button class="enlace lector__azar" id="lector-azar" type="button">Ábrelo en cualquier página</button>
+    <div class="lector__zoom">
+      <button class="icono" id="lector-menos" type="button" aria-label="Ver más pequeño"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button>
+      <button class="icono" id="lector-mas" type="button" aria-label="Ver más grande"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button>
+    </div>
+  </header>
+  <div class="lector__mesa" id="lector-mesa" tabindex="0" aria-label="Página del libro">
+    <div class="lector__hoja" id="lector-hoja"></div>
+    <div class="solo-lectores" id="lector-texto"></div>
+  </div>
+  <footer class="lector__pie">
+    <button class="icono" id="lector-anterior" type="button" aria-label="Página anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg></button>
+    <div class="lector__avance">
+      <input id="lector-rango" type="range" min="0" max="1" value="0" step="1" aria-label="Avanzar por el libro">
+      <output id="lector-numero" for="lector-rango"></output>
+    </div>
+    <button class="icono" id="lector-siguiente" type="button" aria-label="Página siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 5.500 16 12l-6.500 6.500"/></svg></button>
+  </footer>
+</section>
+
+</main>
+
+<div class="velo" id="secreto" role="dialog" aria-modal="true" aria-labelledby="secreto-texto" inert>
+  <div class="velo__contenido">
+    <p class="velo__frase" id="secreto-texto"></p>
+    <button class="boton boton--crema" id="secreto-cerrar" type="button">Volver a mi regalo</button>
+  </div>
+</div>
+
+<div class="velo velo--anillo" id="anillo" role="dialog" aria-modal="true" aria-labelledby="anillo-texto" inert>
+  <div class="velo__contenido">
+    <img class="velo__anillo" src="img/anillo.svg" alt="">
+    <p class="velo__frase" id="anillo-texto"></p>
+    <div class="velo__botones">
+      <button class="boton boton--crema" id="anillo-volver" type="button">Volver a mi regalo</button>
+      <button class="boton boton--tenue" id="anillo-seguir" type="button">Seguir leyendo</button>
+    </div>
+  </div>
+</div>
+
+<canvas class="particulas particulas--frente" id="particulas-frente" aria-hidden="true"></canvas>
+
+<script src="js/regalo.js?v=181883c2"></script>
+<noscript><p class="aviso" style="position:fixed;inset:auto 0 6%;text-align:center">Para abrir este regalo, activa JavaScript en tu navegador.</p></noscript>
+</body>
+</html>
