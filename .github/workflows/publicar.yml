@@ -4,8 +4,8 @@ on:
     inputs:
       maquina:
         type: choice
-        default: ubuntu-24.04
-        options: [ubuntu-24.04, ubuntu-latest, ubuntu-22.04, ubuntu-24.04-arm, windows-latest]
+        default: ubuntu-latest
+        options: [ubuntu-latest, regalo-local]
 permissions:
   contents: read
   pages: write
